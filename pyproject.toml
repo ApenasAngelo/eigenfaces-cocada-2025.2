@@ -1,7 +1,10 @@
 [project]
 name = "eigenfaces-cocada"
 version = "0.1.0"
-description = "Projeto de "Computação científica e análise de dados" que fala sobre Eigenfaces"
+description = "Projeto de Computação científica e análise de dados que fala sobre Eigenfaces"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=2.3.5",
+    "pillow>=12.0.0",
+]
